@@ -1,0 +1,5 @@
+
+<resources>
+    <string name="app_name">Quick Calc</string>
+    <string name="enter_values">Enter Values</string>
+</resources>

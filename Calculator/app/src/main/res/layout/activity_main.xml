@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/calcCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardBackgroundColor="@color/calcPanel"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- Display -->
+            <EditText
+                android:id="@+id/display"
+                android:layout_width="match_parent"
+                android:layout_height="88dp"
+                android:background="@android:color/transparent"
+                android:clickable="false"
+                android:focusable="false"
+                android:gravity="end|center_vertical"
+                android:inputType="none"
+                android:paddingHorizontal="8dp"
+                android:text="0"
+                android:textColor="@color/calcText"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+
+            <!-- Memory row -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:alignmentMode="alignBounds"
+                android:columnCount="6"
+                android:useDefaultMargins="true">
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="MC" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="MR" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="M+" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="M-" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="MS" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Small"
+                    android:onClick="onKeyPress"
+                    android:text="Mv" />
+            </GridLayout>
+
+            <!-- Keypad -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:alignmentMode="alignBounds"
+                android:columnCount="4"
+                android:rowCount="6"
+                android:useDefaultMargins="true">
+
+                <!-- % CE C ⌫ -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="%" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="CE" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="C" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="⌫" />
+
+                <!-- 1/x x² ²√x ÷ -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="1/x" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="x²" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="²√x" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="÷" />
+
+                <!-- 7 8 9 × -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="7" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="8" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="9" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="×" />
+
+                <!-- 4 5 6 - -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="4" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="5" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="6" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="-" />
+
+                <!-- 1 2 3 + -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="2" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="3" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Op"
+                    android:onClick="onKeyPress"
+                    android:text="+" />
+
+                <!-- ± 0 . = -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="±" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="0" />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton"
+                    android:onClick="onKeyPress"
+                    android:text="." />
+
+                <com.google.android.material.button.MaterialButton
+                    style="@style/CalcButton.Eq"
+                    android:onClick="onKeyPress"
+                    android:text="=" />
+            </GridLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

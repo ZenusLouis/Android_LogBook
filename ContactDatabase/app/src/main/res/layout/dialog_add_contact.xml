@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+  <TextView
+      android:id="@+id/txtTitle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="@string/add_contact"
+      android:textStyle="bold"
+      android:textSize="18sp"
+      android:paddingBottom="12dp" />
+
+  <EditText
+      android:id="@+id/edtName"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Full name (e.g. Alice Nguyen)"
+      android:inputType="textPersonName"
+      android:paddingVertical="8dp" />
+
+  <EditText
+      android:id="@+id/edtPhone"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Phone number (e.g. 0901234567)"
+      android:inputType="phone"
+      android:paddingVertical="8dp"
+      android:layout_marginTop="8dp" />
+
+  <Spinner
+      android:id="@+id/spnAvatar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="12dp" />
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:gravity="end"
+      android:layout_marginTop="16dp">
+
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cancel" />
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/save"
+        android:layout_marginStart="12dp" />
+  </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Contact DB</string>
+  <string name="add_contact">Add Contact</string>
+  <string name="name">Name</string>
+  <string name="phone">Phone</string>
+  <string name="save">Save</string>
+  <string name="cancel">Cancel</string>
+  <string name="choose_avatar">Choose avatar</string>
+</resources>

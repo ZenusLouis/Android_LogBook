@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="thumb_size">64dp</dimen>
+    <dimen name="thumb_radius">8dp</dimen>
+    <dimen name="thumb_stroke">1dp</dimen>
+    <dimen name="thumb_stroke_selected">2dp</dimen>
+</resources>
